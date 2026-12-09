@@ -598,6 +598,14 @@ p {
   aspect-ratio: 4 / 3;
 }
 
+.office-photos__wide {
+  grid-column: 1 / -1;
+}
+
+.office-photos__wide img {
+  aspect-ratio: 16 / 9;
+}
+
 .office-photos__caption {
   grid-column: 1 / -1;
   margin: 0;
