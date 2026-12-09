@@ -1,40 +1,524 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sl-theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Skinner Legacies | Coming Soon</title>
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      body {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: #f5f5f0;
-        font-family: Georgia, "Times New Roman", serif;
-        color: #1a1a1a;
-        text-align: center;
-        padding: 2rem;
-      }
-      .wrapper { max-width: 480px; }
-      h1 {
-        font-size: clamp(2rem, 6vw, 3rem);
-        font-weight: 700;
-        letter-spacing: -0.01em;
-        margin-bottom: 1rem;
-      }
-      p {
-        font-size: 1.125rem;
-        line-height: 1.6;
-        color: #555;
-      }
-    </style>
+    <title>Skinner Legacies | Behavioral Health & Community Support</title>
+    <meta
+      name="description"
+      content="Skinner Legacies offers behavioral health, psychiatric support, community services, crisis intervention, and coordinated care for individuals and families in Berea, Ohio."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="icon" type="image/png" href="images/logo-mark-transparent.png" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="wrapper">
-      <h1>Coming Soon</h1>
-      <p>Skinner Legacies is on its way. Check back soon.</p>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="Skinner Legacies home">
+          <img src="images/logobannertransparent.png" alt="Skinner Legacies" />
+        </a>
+        <div class="nav-cta">
+          <nav aria-label="Primary">
+            <ul class="nav-list">
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#founder">Our Team</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
+          <a class="button button--primary" href="#contact">Start an Inquiry</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="crisis-banner" role="note">
+      <div class="container crisis-banner__inner">
+        <span class="crisis-banner__label">In crisis right now?</span>
+        <span>Call our 24/7 crisis line at <a href="tel:14402633862">440-263-3862</a>, or call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline). In an emergency, call 911.</span>
+      </div>
     </div>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero__layout">
+          <div class="hero__content">
+            <p class="eyebrow">Behavioral health and community support in Berea, Ohio</p>
+            <h1>Care that meets you where you are.</h1>
+            <p class="hero__lead">
+              Skinner Legacies offers person-centered services for individuals and families seeking
+              stability, guidance, and meaningful progress, support that is responsive, grounded, and
+              built around everyday needs.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#contact">Start an Inquiry</a>
+              <a class="button button--secondary" href="#services">Explore Services</a>
+            </div>
+          </div>
+          <div class="hero__art">
+            <img src="images/logo-mark-transparent.png" alt="Skinner Legacies mark" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Whole-person care</p>
+            <h2>Every part of our mark reflects a part of the person we support.</h2>
+            <p>Skinner Legacies builds care around four things that shape wellbeing every day.</p>
+          </div>
+          <div class="pillars">
+            <article class="pillar">
+              <i class="fa-solid fa-person-running" aria-hidden="true"></i>
+              <h3>Physical Wellbeing</h3>
+              <p>Encouraging movement and healthy routines as part of everyday stability.</p>
+            </article>
+            <article class="pillar">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <h3>Learning &amp; Growth</h3>
+              <p>Building skills and knowledge that support independence over time.</p>
+            </article>
+            <article class="pillar">
+              <i class="fa-solid fa-brain" aria-hidden="true"></i>
+              <h3>Mental Health</h3>
+              <p>Clinical and community-based support for emotional and behavioral wellness.</p>
+            </article>
+            <article class="pillar">
+              <i class="fa-solid fa-spa" aria-hidden="true"></i>
+              <h3>Mindfulness &amp; Calm</h3>
+              <p>Helping individuals and families find steadiness in difficult moments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Services</p>
+            <h2>Areas of support</h2>
+            <p>These descriptions can be edited anytime as offerings and intake flow become more specific.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i></div>
+              <h3>Diagnostic Assessment</h3>
+              <p>
+                A clinical evaluation of mental health, developmental, or substance use needs that
+                results in a clear report and a recommended plan of care.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-comment-medical" aria-hidden="true"></i></div>
+              <h3>Outpatient Therapy</h3>
+              <p>
+                One-on-one and family counseling that addresses mental health, substance use, and the
+                everyday stress that comes with them.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-route" aria-hidden="true"></i></div>
+              <h3>Case Management</h3>
+              <p>
+                Coordinated planning and advocacy that helps connect clients to providers, services,
+                referrals, and supportive resources.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-life-ring" aria-hidden="true"></i></div>
+              <h3>Crisis Intervention</h3>
+              <p>
+                Responsive care during urgent moments, including help identifying triggers ahead of
+                time and building a plan to stay safe.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i></div>
+              <h3>Psychosocial Rehabilitation</h3>
+              <p>
+                Skill-building support that encourages independence, confidence, and stronger social
+                and emotional functioning.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></div>
+              <h3>Therapeutic Behavioral Services</h3>
+              <p>
+                Therapeutic care that supports emotional wellness, behavioral growth, and practical
+                next steps for individuals and families.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-sun" aria-hidden="true"></i></div>
+              <h3>Mental Health Day Treatment</h3>
+              <p>
+                Structured daytime support that encourages routine, engagement, therapeutic
+                participation, and ongoing progress.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-hand-holding-medical" aria-hidden="true"></i></div>
+              <h3>Substance Use Disorder Services</h3>
+              <p>
+                Assessment and treatment support for individuals navigating substance use, alongside
+                the mental health care that often goes with it.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-heart-crack" aria-hidden="true"></i></div>
+              <h3>Grief Therapy</h3>
+              <p>
+                Compassionate support for individuals and families processing loss, at whatever pace
+                that takes.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-laptop-medical" aria-hidden="true"></i></div>
+              <h3>Telehealth Services</h3>
+              <p>
+                Secure video visits that bring therapy and support to wherever it's easiest to meet,
+                no transportation or time off required.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></div>
+              <h3>OhioRISE Behavioral Health Respite</h3>
+              <p>
+                Short-term respite care for youth enrolled in OhioRISE, giving caregivers relief while
+                maintaining steady, attentive support.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon"><i class="fa-solid fa-people-arrows" aria-hidden="true"></i></div>
+              <h3>Referral, Information, and Consultation</h3>
+              <p>
+                Help finding and connecting with mental health, substance use, and community services,
+                plus consultation for schools, courts, providers, and families.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Our approach</p>
+            <h2>Thoughtful, community-based support for real-life needs.</h2>
+          </div>
+          <div class="values-grid">
+            <article class="value-card">
+              <h3>Responsive</h3>
+              <p>We aim to meet people where they are and help them move toward stability.</p>
+            </article>
+            <article class="value-card">
+              <h3>Connected</h3>
+              <p>We build care around people, families, relationships, and support systems.</p>
+            </article>
+            <article class="value-card">
+              <h3>Practical</h3>
+              <p>We focus on support that feels useful, grounded, and sustainable over time.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="founder">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Leadership</p>
+            <h2>Meet the founders</h2>
+          </div>
+          <div class="founder-grid">
+            <div class="founder-card">
+              <img class="founder-avatar founder-avatar--photo" src="images/amber-skinner.jpg" alt="Amber Skinner" width="140" height="140" loading="lazy" />
+              <div>
+                <p class="founder-name"><strong>Amber Skinner</strong></p>
+                <p class="founder-role">Co-Owner &amp; Chief Executive Officer</p>
+                <p class="founder-bio">
+                  Amber founded Skinner Legacies to bring accessible behavioral health and community
+                  support to Berea and the surrounding area. Her full bio and background are on the
+                  way, along with the rest of the Skinner Legacies team as it grows.
+                </p>
+              </div>
+            </div>
+            <div class="founder-card">
+              <img class="founder-avatar founder-avatar--photo" src="images/chris-skinner.jpg" alt="Christopher Skinner, PhD" width="140" height="140" loading="lazy" />
+              <div>
+                <p class="founder-name"><strong>Christopher Skinner, PhD</strong></p>
+                <p class="founder-role">Co-Owner &amp; Chief Compliance Officer</p>
+                <p class="founder-bio">
+                  Christopher has spent over 15 years as an educator, including his current role as a
+                  professor at Cleveland State University. He holds a doctorate in education and
+                  health professions and works as both a nutrition specialist and personal trainer,
+                  bringing a whole-person approach to health and learning to Skinner Legacies.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container contact-layout">
+          <div class="contact-panel">
+            <p class="eyebrow">Inquiry form</p>
+            <h2>Reach out to start the conversation.</h2>
+            <p>
+              If you are looking for services, exploring care options, or making a referral, send a
+              quick message and Skinner Legacies can follow up with next steps.
+            </p>
+
+            <ul class="quick-facts">
+              <li>
+                <span class="quick-facts__label">Phone</span>
+                <a href="tel:14404671555">440-467-1555</a>
+              </li>
+              <li>
+                <span class="quick-facts__label">24/7 Crisis Line</span>
+                <a href="tel:14402633862">440-263-3862</a>
+              </li>
+              <li>
+                <span class="quick-facts__label">Fax</span>
+                440-399-9470
+              </li>
+              <li>
+                <span class="quick-facts__label">Email</span>
+                <a href="mailto:info@skinnerlegacies.com">info@skinnerlegacies.com</a>
+              </li>
+              <li>
+                <span class="quick-facts__label">Location</span>
+                <a href="https://maps.google.com/?q=398+West+Bagley+Rd+Suite+10+Berea+OH+44017" target="_blank" rel="noopener">398 West Bagley Rd, Suite 10, Berea, OH 44017</a>
+              </li>
+              <li>
+                <span class="quick-facts__label">Hours</span>
+                Monday &ndash; Friday, 9:00 AM &ndash; 5:00 PM
+              </li>
+            </ul>
+
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps?q=398+West+Bagley+Rd+Suite+10+Berea+OH+44017&output=embed"
+                title="Map to Skinner Legacies at 398 West Bagley Rd, Suite 10, Berea, OH"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <p class="contact-note">A photo of our building is coming soon.</p>
+
+            <div class="success-card" id="thank-you" tabindex="-1">
+              <strong>Thank you.</strong>
+              <span>Your message has been sent. Skinner Legacies can follow up with next steps.</span>
+            </div>
+          </div>
+
+          <form class="intake-form" action="https://formspree.io/f/xjgdwllg" method="POST">
+            <div class="form-grid">
+              <div class="form-row">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+              </div>
+
+              <div class="form-row">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+
+              <div class="form-row">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" />
+              </div>
+
+              <div class="form-row">
+                <label for="role">I am a</label>
+                <div class="select-wrap">
+                  <select id="role" name="role">
+                    <option value="">Please select</option>
+                    <option>Prospective client</option>
+                    <option>Parent or caregiver</option>
+                    <option>Family member</option>
+                    <option>Referral partner</option>
+                    <option>Community partner</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="service-interest">Service of interest</label>
+              <div class="select-wrap">
+                <select id="service-interest" name="service_interest" required>
+                  <option value="">Select a service</option>
+                  <option>Diagnostic Assessment</option>
+                  <option>Outpatient Therapy</option>
+                  <option>Case Management</option>
+                  <option>Crisis Intervention</option>
+                  <option>Psychosocial Rehabilitation</option>
+                  <option>Therapeutic Behavioral Services</option>
+                  <option>Mental Health Day Treatment</option>
+                  <option>Substance Use Disorder Services</option>
+                  <option>Grief Therapy</option>
+                  <option>Telehealth Services</option>
+                  <option>OhioRISE Behavioral Health Respite</option>
+                  <option>Referral, Information, and Consultation</option>
+                  <option>Multiple services / not sure yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label for="message">How can we help?</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Share a brief overview of what you are looking for."
+                required
+              ></textarea>
+            </div>
+
+            <input type="hidden" name="_subject" value="New Skinner Legacies inquiry" />
+            <input type="hidden" name="_next" value="https://skinnerlegacies.com/?submitted=true#thank-you" />
+
+            <button class="button button--primary button--full" type="submit">Submit Inquiry</button>
+            <p class="form-note">
+              Please do not include highly sensitive medical information in this message. By
+              providing your phone number, you consent to receive text messages from Skinner
+              Legacies about your inquiry. Message frequency varies. Message and data rates may
+              apply. Reply STOP to opt out or HELP for help. We do not share your information with
+              third parties for marketing purposes. See our <a href="/privacy/">Privacy Policy</a>.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container">
+          <h2>Ready to talk about care that fits your family?</h2>
+          <a class="button button--secondary" href="#contact">Start an Inquiry</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <img src="images/logobannertransparent.png" alt="Skinner Legacies" />
+            <p>Behavioral health and community support in Berea, Ohio.</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-col">
+              <h4>Site</h4>
+              <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#founder">Our Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Reach Us</h4>
+              <ul>
+                <li><strong>Office:</strong> <a href="tel:14404671555">440-467-1555</a></li>
+                <li><strong>Fax:</strong> 440-399-9470</li>
+                <li><strong>Email:</strong> <a href="mailto:info@skinnerlegacies.com">info@skinnerlegacies.com</a></li>
+                <li><strong>Address:</strong> <a href="https://maps.google.com/?q=398+West+Bagley+Rd+Suite+10+Berea+OH+44017" target="_blank" rel="noopener">398 West Bagley Rd, Suite 10, Berea, OH 44017</a></li>
+                <li><strong>Hours:</strong> Mon &ndash; Fri, 9:00 AM &ndash; 5:00 PM</li>
+                <li><strong>24/7 Crisis Line:</strong> <a href="tel:14402633862">440-263-3862</a></li>
+                <li>Or call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline)</li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="/privacy/">Privacy Policy</a></li>
+                <li><a href="/hipaa-notice/">HIPAA Notice of Privacy Practices</a></li>
+              </ul>
+            </div>
+            <div class="footer-col">
+              <h4>Patient Resources</h4>
+              <ul>
+                <li><a href="/documents/client-rights-policy.pdf" target="_blank" rel="noopener">Client Rights Policy</a></li>
+                <li><a href="/documents/grievance-policy.pdf" target="_blank" rel="noopener">Grievance Policy and Procedure</a></li>
+                <li><a href="/cost-of-services/">Cost of Services &amp; Good Faith Estimate</a></li>
+                <li><a href="/documents/reasonable-accommodations-policy.pdf" target="_blank" rel="noopener">Reasonable Accommodations Policy</a></li>
+                <li><a href="/handbook/">Client Handbook &amp; Orientation</a></li>
+                <li><a href="/documents/provider-service-plan.pdf" target="_blank" rel="noopener">Provider Service Plan</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Skinner Legacies LLC. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        'use strict';
+        var STORAGE_KEY = 'sl-theme';
+        var root = document.documentElement;
+        var toggle = document.getElementById('themeToggle');
+        var icon = toggle ? toggle.querySelector('i') : null;
+
+        function systemPrefersDark() {
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        }
+
+        function effectiveTheme() {
+          var explicit = root.getAttribute('data-theme');
+          if (explicit === 'dark' || explicit === 'light') return explicit;
+          return systemPrefersDark() ? 'dark' : 'light';
+        }
+
+        function render() {
+          if (!icon || !toggle) return;
+          var isDark = effectiveTheme() === 'dark';
+          icon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+          toggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+        }
+
+        if (toggle) {
+          toggle.addEventListener('click', function () {
+            var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            try { localStorage.setItem(STORAGE_KEY, next); } catch (e) {}
+            render();
+          });
+        }
+
+        render();
+      })();
+    </script>
   </body>
 </html>
