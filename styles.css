@@ -485,6 +485,13 @@ p {
   font-weight: 700;
 }
 
+.founder-avatar--photo {
+  object-fit: cover;
+  object-position: center 30%;
+  background: var(--surface-soft);
+  box-shadow: 0 0 0 4px var(--surface), 0 0 0 6px var(--blue-500);
+}
+
 .founder-name {
   font-size: 1.3rem;
   margin-bottom: 0.2rem;
